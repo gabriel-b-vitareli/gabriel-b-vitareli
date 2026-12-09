@@ -111,13 +111,13 @@
 
 ### LINGUAGENS
 
-<img src="https://skillicons.dev/icons?i=python,lua,html,css,php,c,cs,md" />
+<img src="https://skillicons.dev/icons?i=python,lua,html,css,php,c,cs,md&theme=dark" />
 
 <br>
 
 ### FERRAMENTAS E TECNOLOGIAS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,robloxstudio,postgresql,mongodb" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,robloxstudio,postgresql,postman,mongodb,dotnet,windows,linux,powershell,bash,arduino&theme=dark" />
 
 </div>
 
