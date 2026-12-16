@@ -42,36 +42,45 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 
 <td width="33%" valign="top" align="center">
 <a href="https://store.steampowered.com/app/553850/HELLDIVERS_2/">
-<img src="https://placehold.co/460x215/161B22/58A6FF/png?text=HELLDIVERS+2" alt="Capa de NOME DO JOGO 1" width="100%"/><!-- TROQUE por img/hall-1.jpg -->
+<img src="media/helldivers-2.png" alt="Capa de Helldivers 2" width="100%"/>
 </a>
 <br><br>
 <b>#1</b> · <b>HELLDIVERS 2</b>
 <br>
+</td>
 
 <td width="33%" valign="top" align="center">
-<a href="#"><!-- TROQUE o # pelo link do jogo (Steam, site oficial, itch.io...) -->
-<img src="https://placehold.co/460x215/161B22/58A6FF/png?text=NOME+DO+JOGO+2" alt="Capa de NOME DO JOGO 2" width="100%"/><!-- TROQUE por img/hall-2.jpg -->
+<a href="https://store.steampowered.com/app/1449690/The_Walking_Dead_The_Telltale_Definitive_Series/">
+<img src="media/twdg.png" alt="Capa de The Walking Dead Definitive" width="100%"/>
 </a>
 <br><br>
 <b>#2</b> · <b>THE WALKING DEAD</b>
 <br>
+</td>
 
 <td width="33%" valign="top" align="center">
-<a href="#"><!-- TROQUE o # pelo link do jogo (Steam, site oficial, itch.io...) -->
-<img src="https://placehold.co/460x215/161B22/58A6FF/png?text=NOME+DO+JOGO+3" alt="Capa de NOME DO JOGO 3" width="100%"/><!-- TROQUE por img/hall-3.jpg -->
+<a href="https://store.steampowered.com/app/367520/Hollow_Knight/">
+<img src="media/hollow.png" alt="Capa de Hollow Knight" width="100%"/>
 </a>
 <br><br>
 <b>#3</b> · <b>HOLLOW KNIGHT</b>
 <br>
+</td>
+
+</tr>
+<tr>
 
 <td width="33%" valign="top" align="center">
-<a href="#"><!-- TROQUE o # pelo link do jogo (Steam, site oficial, itch.io...) -->
-<img src="https://placehold.co/460x215/161B22/58A6FF/png?text=NOME+DO+JOGO+3" alt="Capa de NOME DO JOGO 3" width="100%"/><!-- TROQUE por img/hall-3.jpg -->
+<a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/">
+<img src="media/rdr2.png" alt="Capa de Red Dead Redemption 2" width="100%"/>
 </a>
 <br><br>
-<b>#3</b> · <b>RED DEAD REDEMPTION 2</b>
+<b>#4</b> · <b>RED DEAD REDEMPTION 2</b>
 <br>
+</td>
 
+<td width="33%"></td>
+<td width="33%"></td>
 
 </tr>
 </table>
