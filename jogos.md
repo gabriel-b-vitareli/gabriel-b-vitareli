@@ -79,6 +79,24 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <br>
 </td>
 
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/">
+<img src="media/silksong.png" alt="Capa de Hollow Knight Silksong" width="100%"/>
+</a>
+<br><br>
+<b>#5</b> · <b>HOLLOW KNIGHT SILKSONG</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/208650/Batman_Arkham_Knight/">
+<img src="media/batman.png" alt="Capa de Batman Arkham Knight" width="100%"/>
+</a>
+<br><br>
+<b>#6</b> · <b>BATMAN ARKHAM KNIGHT</b>
+<br>
+</td>
+
 <td width="33%"></td>
 <td width="33%"></td>
 
