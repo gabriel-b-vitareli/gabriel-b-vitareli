@@ -97,9 +97,6 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <br>
 </td>
 
-<td width="33%"></td>
-<td width="33%"></td>
-
 </tr>
 </table>
 
