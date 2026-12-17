@@ -249,6 +249,10 @@ Alguns dos meus jogos favoritos.
 </a>
 </div>
 
+<div align="center">
+<img src="https://steampresence.gabriel-braga-vitareli23.workers.dev/api/steam?id=76561199230991691" alt="Steam Presence"/>
+</div>
+
 ---
 
 ## `07` — FILOSOFIA
