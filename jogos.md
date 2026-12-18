@@ -100,6 +100,12 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 </tr>
 </table>
 
+## `02` - JOGANDO AGORA
+
+<div align="center">
+<img src="https://steampresence.gabriel-braga-vitareli23.workers.dev/api/steam?id=76561199230991691" alt="Steam Presence"/>
+</div>
+
 <!---
 
 ## `02` — JOGANDO AGORA
