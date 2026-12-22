@@ -106,6 +106,8 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <img src="https://steampresence.gabriel-braga-vitareli23.workers.dev/api/steam?id=76561199230991691" alt="Steam Presence"/>
 </div>
 
+
+
 <details>
 <summary><h2><code>03</code> - JOGOS PLATINADOS</h2></summary>
 
@@ -117,7 +119,7 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <img src="media/helldivers-2.png" alt="Capa de Helldivers 2" width="100%"/>
 </a>
 <br><br>
-<b>#1</b> · <b>HELLDIVERS 2</b>
+<b>HELLDIVERS 2</b>
 <br>
 </td>
 
@@ -126,16 +128,16 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <img src="media/twdg.png" alt="Capa de The Walking Dead Definitive" width="100%"/>
 </a>
 <br><br>
-<b>#2</b> · <b>THE WALKING DEAD</b>
+<b>THE WALKING DEAD</b>
 <br>
 </td>
 
 <td width="33%" valign="top" align="center">
-<a href="https://store.steampowered.com/app/367520/Hollow_Knight/">
-<img src="media/hollow.png" alt="Capa de Hollow Knight" width="100%"/>
+<a href="https://store.steampowered.com/app/2795000/The_WereCleaner/">
+<img src="media/werecleaner.png" alt="Capa de The Werecleaner" width="100%"/>
 </a>
 <br><br>
-<b>#3</b> · <b>THE WERECLEANER</b>
+<b>THE WERECLEANER</b>
 <br>
 </td>
 
@@ -143,39 +145,39 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <tr>
 
 <td width="33%" valign="top" align="center">
-<a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/">
-<img src="media/rdr2.png" alt="Capa de Red Dead Redemption 2" width="100%"/>
+<a href="https://store.steampowered.com/app/1118200/People_Playground/">
+<img src="media/people.png" alt="Capa de People Playground" width="100%"/>
 </a>
 <br><br>
-<b>#4</b> · <b>PEOPLE PLAYGROUND</b>
+<b>PEOPLE PLAYGROUND</b>
 <br>
 </td>
 
 <td width="33%" valign="top" align="center">
-<a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/">
-<img src="media/silksong.png" alt="Capa de Hollow Knight Silksong" width="100%"/>
+<a href="https://store.steampowered.com/app/2835570/Buckshot_Roulette/">
+<img src="media/buckshot.png" alt="Capa de Buckshot Rouelette" width="100%"/>
 </a>
 <br><br>
-<b>#5</b> · <b>BUCKSHOT ROULETTE</b>
+<b>BUCKSHOT ROULETTE</b>
 <br>
 </td>
 
 <td width="33%" valign="top" align="center">
-<a href="https://store.steampowered.com/app/208650/Batman_Arkham_Knight/">
-<img src="media/batman.png" alt="Capa de Batman Arkham Knight" width="100%"/>
+<a href="https://store.steampowered.com/app/48000/LIMBO/">
+<img src="media/limbo.png" alt="Capa de LIMBO" width="100%"/>
 </a>
 <br><br>
-<b>#6</b> · <b>LIMBO</b>
+<b>LIMBO</b>
 <br>
 </td>
 
 </tr>
 <td width="33%" valign="top" align="center">
-<a href="https://store.steampowered.com/app/208650/Batman_Arkham_Knight/">
-<img src="media/batman.png" alt="Capa de Batman Arkham Knight" width="100%"/>
+<a href="https://store.steampowered.com/app/239030/Papers_Please/">
+<img src="media/papers.png" alt="Capa de Papers, Please" width="100%"/>
 </a>
 <br><br>
-<b>#6</b> · <b>PAPERS, PLEASE</b>
+<b>PAPERS, PLEASE</b>
 <br>
 </td>
 <tr>
