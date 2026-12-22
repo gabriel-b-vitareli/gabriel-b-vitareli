@@ -106,6 +106,87 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <img src="https://steampresence.gabriel-braga-vitareli23.workers.dev/api/steam?id=76561199230991691" alt="Steam Presence"/>
 </div>
 
+<details>
+<summary><h2><code>03</code> - JOGOS PLATINADOS</h2></summary>
+
+<table>
+<tr>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/553850/HELLDIVERS_2/">
+<img src="media/helldivers-2.png" alt="Capa de Helldivers 2" width="100%"/>
+</a>
+<br><br>
+<b>#1</b> · <b>HELLDIVERS 2</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1449690/The_Walking_Dead_The_Telltale_Definitive_Series/">
+<img src="media/twdg.png" alt="Capa de The Walking Dead Definitive" width="100%"/>
+</a>
+<br><br>
+<b>#2</b> · <b>THE WALKING DEAD</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/367520/Hollow_Knight/">
+<img src="media/hollow.png" alt="Capa de Hollow Knight" width="100%"/>
+</a>
+<br><br>
+<b>#3</b> · <b>THE WERECLEANER</b>
+<br>
+</td>
+
+</tr>
+<tr>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/">
+<img src="media/rdr2.png" alt="Capa de Red Dead Redemption 2" width="100%"/>
+</a>
+<br><br>
+<b>#4</b> · <b>PEOPLE PLAYGROUND</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/">
+<img src="media/silksong.png" alt="Capa de Hollow Knight Silksong" width="100%"/>
+</a>
+<br><br>
+<b>#5</b> · <b>BUCKSHOT ROULETTE</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/208650/Batman_Arkham_Knight/">
+<img src="media/batman.png" alt="Capa de Batman Arkham Knight" width="100%"/>
+</a>
+<br><br>
+<b>#6</b> · <b>LIMBO</b>
+<br>
+</td>
+
+</tr>
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/208650/Batman_Arkham_Knight/">
+<img src="media/batman.png" alt="Capa de Batman Arkham Knight" width="100%"/>
+</a>
+<br><br>
+<b>#6</b> · <b>PAPERS, PLEASE</b>
+<br>
+</td>
+<tr>
+
+  
+</tr>
+</table>
+
+</details>
+
+
 <!---
 
 ## `02` — JOGANDO AGORA
