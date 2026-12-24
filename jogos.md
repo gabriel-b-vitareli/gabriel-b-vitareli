@@ -180,10 +180,120 @@ Jogos que me divertem, me inspiram e, às vezes, viram projeto.
 <b>PAPERS, PLEASE</b>
 <br>
 </td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/2592160/Dispatch/">
+<img src="media/dispatch.png" alt="Capa de Dispatch" width="100%"/>
+</a>
+<br><br>
+<b>DISPATCH</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1222140/Detroit_Become_Human/">
+<img src="media/detroit.png" alt="Capa de Detroit: Become Human" width="100%"/>
+</a>
+<br><br>
+<b>DETROIT: BECOME HUMAN</b>
+<br>
+</td>
+</tr>
+
 <tr>
 
+</tr>
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1135690/Unpacking/">
+<img src="media/unpacking.png" alt="Capa de Unpacking" width="100%"/>
+</a>
+<br><br>
+<b>UNPACKING</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://www.xbox.com/pt-BR/games/store/slice-zombies-for-kinect/bt54q80snldq">
+<img src="media/slice.png" alt="Capa de Slice Zombies for Kinect" width="100%"/>
+</a>
+<br><br>
+<b>SLICE ZOMBIES FOR KINECT</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/21000/LEGO_Batman_The_Videogame/">
+<img src="media/lego-batman.png" alt="Capa de LEGO Batman: The Videogame" width="100%"/>
+</a>
+<br><br>
+<b>LEGO BATMAN: THE VIDEOGAME</b>
+<br>
+</td>
   
 </tr>
+
+<tr>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/914800/Coffee_Talk/">
+<img src="media/coffee.png" alt="Capa de Coffee Talk" width="100%"/>
+</a>
+<br><br>
+<b>COFFEE TALK</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/1172380/STAR_WARS_Jedi_Fallen_Order/">
+<img src="media/jfo.png" alt="Capa de Star Wars Jedi: Fallen Order" width="100%"/>
+</a>
+<br><br>
+<b>STAR WARS JEDI: FALLEN ORDER</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/265930/Goat_Simulator/">
+<img src="media/goat.png" alt="Capa de Goat Simulator" width="100%"/>
+</a>
+<br><br>
+<b>GOAT SIMULATOR</b>
+<br>
+</td>
+  
+</tr>
+
+<tr>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/255390/Max_The_Curse_of_Brotherhood/">
+<img src="media/max.png" alt="Capa de Max: The Curse of Brotherhood" width="100%"/>
+</a>
+<br><br>
+<b>MAX: THE CURSE OF BROTHERHOOD</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/688740/Fractured_Minds/">
+<img src="media/fractured.png" alt="Capa de Fractured Minds" width="100%"/>
+</a>
+<br><br>
+<b>FRACTURED MINDS</b>
+<br>
+</td>
+
+<td width="33%" valign="top" align="center">
+<a href="https://store.steampowered.com/app/2142680/Kiki/">
+<img src="media/kiki.png" alt="Capa de KIKI" width="100%"/>
+</a>
+<br><br>
+<b>KIKI</b>
+<br>
+</td>
+  
+</tr>
+
 </table>
 
 </details>
