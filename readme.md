@@ -244,7 +244,7 @@ Alguns dos meus jogos favoritos.
 
 <br>
 
-<a href="https://github.com/gabriel-b-vitareli/gabriel-b-vitareli/blob/main/jogos.md">
+<a href="https://gabriel-b-vitareli.github.io/games/">
 <img src="https://img.shields.io/badge/VER_JOGOS_FAVORITOS-161B22?style=for-the-badge&logo=steam&logoColor=58A6FF" alt="Ver lista de jogos favoritos"/>
 </a>
 </div>
