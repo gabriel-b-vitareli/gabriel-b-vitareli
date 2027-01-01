@@ -1,5 +1,5 @@
 <!--
-  PALETA (use só estas cores nos badges e widgets):
+  PALETA DE CORES:
   fundo     → 0D1117
   card      → 161B22
   destaque  → 58A6FF
@@ -27,7 +27,7 @@
 <a href="https://www.instagram.com/_gabrielvitareli/">
   <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=58A6FF" alt="Perfil no Instagram"/>
 </a>
-<!-- TROQUE o link abaixo pela URL real da página de certificados quando ela estiver pronta -->
+
 <a href="https://gabriel-b-vitareli.github.io/certificados">
   <img src="https://img.shields.io/badge/Certificados-161B22?style=for-the-badge&logo=googlescholar&logoColor=58A6FF" alt="Página de certificados"/>
 </a>
@@ -64,14 +64,6 @@ estudante de programação
 $ cat missao.txt
 aprender construindo, um projeto de cada vez.
 ```
-
-<!--
-  DICA: troque a linha "missao.txt" por algo pessoal e específico, por exemplo:
-  - qual foi o primeiro programa que você fez
-  - o que te fez gostar de montar PC
-  - o que você quer construir no futuro
-  Duas frases concretas marcam mais que cinco genéricas.
--->
 
 ---
 
