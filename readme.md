@@ -56,8 +56,8 @@ gabriel-braga-vitareli
 
 $ cat sobre.txt
 estudante de programação
-├── 2º ano do ensino médio
-├── Desenvolvimento de Sistemas no SENAI
+├── 3º ano do ensino médio
+├── Desenvolvimento de Sistemas no SENAI • 2° Ano
 ├── software  → PHP, C, C#, jogos 2D no navegador
 └── hardware  → montagem de computadores
 
@@ -236,18 +236,20 @@ Cursos e certificações que conquistei ao longo da minha jornada.
 
 ---
 
-## `06` — JOGOS FAVORITOS
+## `06` — PORTFÓLIO DE JOGOS
 
 <div align="center">
 
-Alguns dos meus jogos favoritos.
+Um portfólio pessoal dos meus jogos. Zerados, platinados e meus favoritos.
 
 <br>
 
 <a href="https://gabriel-b-vitareli.github.io/games/">
-<img src="https://img.shields.io/badge/VER_JOGOS_FAVORITOS-161B22?style=for-the-badge&logo=steam&logoColor=58A6FF" alt="Ver lista de jogos favoritos"/>
+<img src="https://img.shields.io/badge/VER_JOGOS_FAVORITOS-161B22?style=for-the-badge&logo=steam&logoColor=58A6FF" alt="Ver portfólio de jogos"/>
 </a>
 </div>
+
+<br>
 
 <div align="center">
 <img src="https://steampresence.gabriel-braga-vitareli23.workers.dev/api/steam?id=76561199230991691" alt="Steam Presence"/>
